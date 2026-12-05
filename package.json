@@ -48,7 +48,7 @@
     "qs": "^6.17.1",
     "sqlite": "^5.1.1",
     "sqlite3": "^5.1.7",
-    "wa-sticker-formatter": "^4.4.4"
+    "wa-sticker-formatter": "^5.0.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.2",
